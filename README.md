@@ -23,7 +23,7 @@ https://cse134b-hw6-pr2c.netlify.app/
 
 Static Site Generator: Eleventy
 
-Node.js version tested: v24.15.0
+Node.js: 24.15.0
 
 Install dependencies: npm ci
 
