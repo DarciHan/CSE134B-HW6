@@ -1,3 +1,4 @@
-https://github.com/DarciHan/cse134b-hw5
-https://darcihan.github.io/cse134b-hw5/
-https://darcihan.github.io/cse134b-hw5/
+https://github.com/DarciHan/CSE134B-HW6
+https://cse134b-hw6-pr2c.netlify.app/
+https://cse134b-hw6-pr2c.netlify.app/stories.html
+https://cse134b-hw6-pr2c.netlify.app/peer-support.html
