@@ -6,11 +6,13 @@ This is my personal portfolio website built using Eleventy.
 It introduces my background, education, interests, and
 experiences as an international student.
 
-For HW6, I integrated my existing portfolio into a static
-site generator, created shared layouts, generated story
-pages from JSON data, and developed a peer support Web
-Component to help international students view my support
-hours in their own time zones.
+For HW6, I integrated my existing portfolio into a static site generator and added the following features:
+
+**Shared Layout**: The **Home, Education, and Interests** pages share the same navigation, footer, and styling.
+
+**Generated Collection**: The **Stories page** displays a collection of stories generated from _data/stories.json. Each story has its own detail page generated using story.njk.
+
+**Web Component and API**: The **Peer Support page** contains a Web Component that uses the **Open-Meteo API** to help international students view my support hours in their own time zones.
 
 ## Deployed Website
 
