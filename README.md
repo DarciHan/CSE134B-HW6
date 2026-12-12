@@ -45,8 +45,14 @@ I changed the shared footer and rebuilt the website to confirm that the changes 
 
 Pages:
 https://cse134b-hw6-pr2c.netlify.app/
+
+
 https://cse134b-hw6-pr2c.netlify.app/education.html
+
+
 https://cse134b-hw6-pr2c.netlify.app/interests.html
+
+
 
 Part 2 Collection
 
@@ -56,6 +62,9 @@ I added a third story about knitting to the JSON file and rebuilt the website. T
 
 Collection:
 https://cse134b-hw6-pr2c.netlify.app/stories.html
+
+
+
 New detail page:
 https://cse134b-hw6-pr2c.netlify.app/story-knitting.html
 
