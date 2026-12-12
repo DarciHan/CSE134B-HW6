@@ -1,0 +1,20 @@
+[
+    {
+        "title": "What Happened in Seattle?",
+        "slug": "seattle",
+        "summary": "A story about my trip to Seattle.",
+        "content": "Visiting Seattle was a memorable experience. I enjoyed exploring a different city, discovering new places, and taking a break from my usual routine in San Diego."
+    },
+    {
+        "title": "My Experience Studying Abroad",
+        "slug": "studying-abroad",
+        "summary": "Some challenges I faced as an international student.",
+        "content": "Studying abroad has taught me how to become more independent. Adjusting to a different environment and education system can be challenging, but it has also helped me grow as a person."
+    },
+    {
+        "title": "My Knitting Journey",
+        "slug": "knitting",
+        "summary": "Exploring my favorite creative hobby.",
+        "content": "Knitting is one of my favorite hobbies. I enjoy experimenting with different patterns and colors. It is a relaxing activity that allows me to take a break from studying and create something with my own hands."
+    }
+]

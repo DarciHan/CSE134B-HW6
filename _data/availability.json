@@ -1,0 +1,14 @@
+[
+    {
+        "day": "Monday",
+        "start": "2:00 PM",
+        "end": "3:00 PM",
+        "available": true
+    },
+    {
+        "day": "Wednesday",
+        "start": "2:00 PM",
+        "end": "3:00 PM",
+        "available": true
+    }
+]

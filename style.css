@@ -211,3 +211,42 @@ cat-facts {
     --cat-background: #40334d;
     --cat-text: #eee0f5;
 }
+
+/*Homework 6 - Part3*/
+peer-support {
+    display: block;
+    margin-top: 20px;
+}
+
+peer-support article {
+    background-color: var(--peer-card-bg, #ffffff);
+    color: var(--peer-card-text, #493428);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid #bcb4b4;
+}
+
+peer-support article h3 {
+    margin-top: 0;
+}
+
+peer-support article p {
+    margin: 10px 0;
+}
+
+peer-support article a {
+    color: var(--peer-link-color, #526D82);
+}
+
+#country,
+#toggle-availability {
+    font: inherit;
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+#toggle-availability {
+    cursor: pointer;
+}

@@ -1,0 +1,18 @@
+---
+layout: layout.njk
+pagination:
+    data: stories
+    size: 1
+    alias: story
+permalink: "story-{{ story.slug }}.html"
+eleventyComputed:
+    title: "{{ story.title }}"
+---
+
+<article>
+    <h1>{{ story.title }}</h1>
+    <p>{{ story.summary }}</p>
+    <p>{{ story.content }}</p>
+</article>
+
+<a href="stories.html">Back to My Stories</a>

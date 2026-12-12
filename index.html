@@ -1,78 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | My Personal Portfolio</title>
-    <link rel="icon" href="knitting.jpg" type="image/jpeg">
-    <script src="theme.js" defer></script>
-    <script src="cat-facts.js" defer></script>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <h1>My Personal Portfolio</h1>
+---
+layout: layout.njk
+title: Home | My Personal Portfolio
+permalink: index.html
+---
 
-        <nav aria-label="Main navigation">
-            <a href="index.html">Home</a>
-            <a href="education.html">Education</a>
-            <a href="stories.html">Stories</a>
-            <a href="interests.html">Interests</a>
+<h1>My Personal Portfolio</h1>
 
-            <a href="form-no-js.html">Contact Form (No JS)</a>
-            <a href="form-with-js.html">Contact Form (With JS)</a>
-        </nav>
+<section>
+    <h2>Welcome to My Portfolio</h2>
+    <div>
+        <p>Hello! My name is Darci Han!</p>
+        <p>Currently studying at <span>UC San Diego</span>.</p>
+    </div>
+</section>
 
-        <button type="button" id="theme-toggle" hidden>
-            Switch to Dark Mode
-        </button>
-    </header>
+<section>
+    <h2>Get to Know Me</h2>
 
-    <main>
-        <section>
-            <h2>Welcome to My Portfolio</h2>
-            <div>
-            <p>
-                Hello! My name is Darci Han!
-            </p>
-            <p>Currently studying at <span>UC San Diego</span>.</p>
-            </div>
-        </section>
+    <article>
+        <h3>My Education</h3>
+        <p>Learn about my academic journey and experiences.</p>
+        <a href="education.html">Explore My Education</a>
+    </article>
 
-        <section>
-            <h2>Get to Know Me</h2>
+    <article>
+        <h3>My Interests</h3>
+        <p>Discover my hobbies and favorite activities.</p>
+        <a href="interests.html">Explore My Interests</a>
+    </article>
 
-            <article>
-                <h3>My Education</h3>
-                <p>Learn about my academic journey and experiences.</p>
-                <a href="education.html">Explore My Education</a>
-            </article>
+    <article>
+        <h3>My Stories</h3>
+        <p>Read about my experiences and personal memories.</p>
+        <a href="stories.html">Read My Stories</a>
+    </article>
+</section>
 
-            <article>
-                <h3>My Interests</h3>
-                <p>Discover my hobbies and favorite activities.</p>
-                <a href="interests.html">Explore My Interests</a>
-            </article>
+<section>
+    <button type="button" id="toggle-compact">
+        Toggle Compact View
+    </button>
 
-            <article>
-                <h3>My Stories</h3>
-                <p>Read about my experiences and personal memories.</p>
-                <a href="stories.html">Read My Stories</a>
-            </article>
-        </section>
+    <cat-facts></cat-facts>
 
-        <section>
-            <button type="button" id="toggle-compact">Toggle Compact View</button>
-            <cat-facts></cat-facts>
-                <noscript>
-                    <p>Enable JavaScript to load cat facts.</p>
-                </noscript>
-        </section>
-    </main>
+    <noscript>
+        <p>Enable JavaScript to load cat facts.</p>
+    </noscript>
+</section>
 
-    <footer>
-        <p><a href="contact.html">Contact Me</a></p>
-        <p><a href="experiments.html">HTML Experiments</a></p>
-    </footer>
-</body>
-</html>
+<script src="cat-facts.js" defer></script>

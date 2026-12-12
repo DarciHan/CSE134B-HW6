@@ -1,0 +1,59 @@
+---
+layout: layout.njk
+title: International Student Peer Support
+permalink: peer-support.html
+---
+
+<h1>International Student Peer Support</h1>
+
+<section>
+    <h2>How I Can Help</h2>
+
+    <p>As an international student, I understand the
+    challenges of adjusting to a new country.</p>
+
+    <p>My peer support hours are for students who
+    want to talk about adjusting to university life,
+    homesickness, cultural differences, or making friends.</p>
+</section>
+
+<section>
+    <h2>Check My Availability</h2>
+
+    <p>Regular support hours are Monday and Wednesday,
+    2:00 PM to 3:00 PM Pacific Time.</p>
+
+    <button type="button" id="toggle-availability" hidden>
+    Toggle Support Session Details 
+    </button>
+
+    <h3>Not in the USA? No problem!</h3>
+
+<p>View my peer support hours in your home country's time zone.</p>
+
+<label for="country">Select your country or region:</label>
+
+<select id="country">
+    <option value="America/Los_Angeles">USA (Pacific Time)</option>
+    <option value="Asia/Yangon">Myanmar</option>
+    <option value="Asia/Singapore">Singapore</option>
+    <option value="Asia/Tokyo">Japan</option>
+    <option value="Asia/Seoul">South Korea</option>
+    <option value="Asia/Shanghai">China</option>
+    <option value="Asia/Kolkata">India</option>
+    <option value="Europe/London">United Kingdom</option>
+    <option value="Australia/Sydney">Australia (Sydney)</option>
+</select>
+
+    <peer-support></peer-support>
+
+    <noscript>
+        <p>Enable JavaScript to check current availability.
+        Regular support hours are Monday and Wednesday,
+        2:00 PM to 3:00 PM.</p>
+    </noscript>
+
+    
+</section>
+
+<script src="peer-support.js" defer></script>
